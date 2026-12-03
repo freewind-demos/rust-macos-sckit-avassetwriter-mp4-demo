@@ -1,0 +1,33 @@
+[package]
+name = "rust-macos-sckit-avassetwriter-mp4-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+
+# 只用到 objc2 这一代 0.6 的绑定；版本号与本地缓存一致，避免重复链接两套 objc2。
+objc2 = "0.6"
+block2 = "0.6"
+dispatch2 = "0.3"
+objc2-foundation = "0.3"
+objc2-core-foundation = "0.3"
+objc2-core-graphics = "0.3"
+objc2-core-media = "0.3"
+objc2-core-video = "0.3"
+objc2-av-foundation = "0.3"
+objc2-screen-capture-kit = "0.3"
+
+[patch.crates-io]
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+winit = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+accesskit_windows = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+accesskit_macos = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+accesskit_atspi_common = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+accesskit_unix = { git = "https://github.com/anomalyco/rune", rev = "c8d492ddab64e6f0040e41f24a019078fd0da410" }
+
+[profile.dev]
+debug = 0
